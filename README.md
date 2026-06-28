@@ -1,4 +1,3 @@
-```md
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Chintan Dave Banner" />
 </p>
@@ -7,11 +6,16 @@
 
 ## About Me
 
-I'm a **Senior Full Stack Developer** with **12+ years of experience** designing, building, and scaling modern web applications for startups and businesses worldwide.
+I'm a **Senior Full Stack Developer** with **12+ years of experience** designing, building, and scaling modern web
+applications for startups and businesses worldwide.
 
-I specialize in **Laravel, Vue.js, PHP, TypeScript, REST API development, MySQL, and software architecture**. Throughout my career, I've delivered scalable software solutions across **SaaS, CRM, ERP, Aviation, Logistics, Travel, and E-commerce** domains.
+I specialize in **Laravel, Vue.js, PHP, TypeScript, REST API development, MySQL, and software architecture**. Throughout
+my career, I've delivered scalable software solutions across **SaaS, CRM, ERP, Aviation, Logistics, Travel, and
+E-commerce** domains.
 
-From Software Developer to **Co-Founder** and now **Technical Lead**, my journey has strengthened both my engineering expertise and business understanding. I enjoy solving complex technical challenges, mentoring developers, improving engineering workflows, and building software that creates long-term value.
+From Software Developer to **Co-Founder** and now **Technical Lead**, my journey has strengthened both my engineering
+expertise and business understanding. I enjoy solving complex technical challenges, mentoring developers, improving
+engineering workflows, and building software that creates long-term value.
 
 ---
 
@@ -57,19 +61,22 @@ From Software Developer to **Co-Founder** and now **Technical Lead**, my journey
 
 **Ulandu** • Jan 2025 – Present
 
-Building scalable SaaS products, leading technical initiatives, improving software architecture, and delivering enterprise-grade solutions.
+Building scalable SaaS products, leading technical initiatives, improving software architecture, and delivering
+enterprise-grade solutions.
 
 ### Co-Founder & Technical Lead
 
 **Novus Infotech Pvt. Ltd.** • Mar 2017 – Dec 2024
 
-Co-founded a software development company, led engineering teams, architected custom software solutions, and partnered with clients to deliver scalable products across multiple industries.
+Co-founded a software development company, led engineering teams, architected custom software solutions, and partnered
+with clients to deliver scalable products across multiple industries.
 
 ### Software Developer
 
 **MindInventory** • Nov 2013 – Feb 2017
 
-Developed enterprise web applications, REST APIs, and business solutions while building a strong software engineering foundation.
+Developed enterprise web applications, REST APIs, and business solutions while building a strong software engineering
+foundation.
 
 ---
 
@@ -102,7 +109,8 @@ Developed enterprise web applications, REST APIs, and business solutions while b
 
 > Most commercial projects are private due to client confidentiality.
 
-I'm gradually publishing reusable tools and open-source projects that showcase my development approach and engineering practices.
+I'm gradually publishing reusable tools and open-source projects that showcase my development approach and engineering
+practices.
 
 Upcoming repositories include:
 
@@ -158,4 +166,3 @@ https://linkedin.com/in/chintandave
 ### Building software that is scalable, maintainable, and built for long-term success.
 
 </div>
-```
